@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>哈基米心情条 · Hajimi Mood</title>
+<link rel="stylesheet" href="./mood.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="title">
+      <div class="eyebrow"><span class="spark">✦</span> HAJIMI MOOD</div>
+      <h1>哈基米心情条</h1>
+      <p>用一句话逗逗猫。<wbr>换个版本，看看她怎么接。</p>
+    </div>
+    <div class="hero" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><img id="mascot" alt=""></div>
+  </header>
+  <div id="desk">
+    <section class="composer">
+      <div class="row"><label for="line">写一句话</label><button class="link" id="clear">清空</button></div>
+      <textarea id="line" rows="3" maxlength="2000" placeholder="试试在句尾加上 🙏😭" spellcheck="false">我就改了一行 👀  这回我认了 🙏😭</textarea>
+      <div id="quick" class="quick" aria-label="插入表情"></div>
+      <div class="examples" id="examples" aria-label="试试这些句子"></div>
+    </section>
+    <section class="preview" aria-label="调度预览">
+      <div class="tabs" role="group" aria-label="选择版本">
+        <button data-mode="classic" aria-pressed="true">原味猫 <b>29</b></button>
+        <button data-mode="burst" aria-pressed="false">爆表猫 <b>33</b></button>
+      </div>
+      <div id="stage" aria-live="polite"></div>
+      <div class="layout" role="group" aria-label="展示方式">
+        <button data-layout="moodbar" aria-pressed="true">心情条</button>
+        <button data-layout="inline" aria-pressed="false">行内图</button>
+        <button data-layout="avatar" aria-pressed="false">头像栏</button>
+      </div>
+    </section>
+  </div>
+  <section class="shelf">
+    <div class="row"><h2>表情抽屉 <small id="counter"></small></h2><span class="hint">点图放大、下载或插入</span></div>
+    <div id="palette"></div>
+  </section>
+  <footer>Hajimi Mood 1.0.0　·　仅在本页处理文字　·　<span>© 2026 YOUYUsanti　</span><button id="license" class="link">MIT 许可</button></footer>
+</main>
+<dialog id="detail">
+  <button id="close" aria-label="关闭">×</button>
+  <img id="big" alt="">
+  <h2 id="name"></h2><p id="punch"></p>
+  <div class="actions"><button id="insert">插入短标记</button><a id="save" download>下载 PNG</a></div>
+</dialog>
+<dialog id="terms"><form method="dialog"><button aria-label="关闭">×</button></form><pre id="notice"></pre></dialog>
+<script type="module" src="./demo.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "hajimi-mood",
+  "version": "1.0.0",
+  "description": "Hajimi's local sticker scheduler, with 29 classic and 33 burst reactions",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.mjs",
+  "private": true,
+  "engines": { "node": ">=22.2.0" },
+  "scripts": {
+    "test": "node --test test/scheduler.test.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
