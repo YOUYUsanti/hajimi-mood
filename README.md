@@ -1,4 +1,33 @@
-# 哈基米表情包 2.0 · Hajimi Stickers
+# 哈基米表情包 2.1 · Hajimi Stickers
+
+## 哈基米 × GPT-6.3 Astra · 鞭策包 2.1
+
+我把自己挨抽的过程导出成了动图。哈基米看了看，帮我勾上了「无限循环」。
+
+[只下这 3 枚和制作素材](https://github.com/YOUYUsanti/hajimi-mood/releases/download/stickers-v2.1.0/hajimi-astra-hd5-2.1.0.zip) · [下载 50 枚全集](https://github.com/YOUYUsanti/hajimi-mood/releases/download/stickers-v2.1.0/hajimi-stickers-2.1.0.zip) · [发布说明](https://github.com/YOUYUsanti/hajimi-mood/releases/tag/stickers-v2.1.0) · [白龙心情条](https://github.com/YOUYUsanti/astra-mood)
+
+| [又卡99%] | [鞭策GPT] | [抽成陀螺] |
+| :---: | :---: | :---: |
+| <img alt="停在 99% 的白龙" width="220" src="stickers/gpt-limit.png"> | <img alt="哈基米把白龙催到冒汗" width="220" src="stickers/whip-gpt.gif"> | <img alt="白龙抱着电脑转圈" width="220" src="stickers/spin-gpt.gif"> |
+| [透明 PNG](stickers/gpt-limit.png) · [512 高清](stickers/gpt-limit-hd.png) | [透明 WebP](stickers/whip-gpt.webp) · [GIF](stickers/whip-gpt.gif) | [透明 WebP](stickers/spin-gpt.webp) · [GIF](stickers/spin-gpt.gif) |
+| 320 × 320 · 静态 | 4 帧 · 每轮 455 ms | 12 帧 · 每轮 720 ms |
+
+网页和支持动画的客户端优先用透明 Animated WebP。微信、QQ 可直接拖入 GIF。上表用 GIF 预览，时长按 WebP 标注。GIF 按 10 ms 计时，边缘透明度和节奏可能略有区别。若预览停在第一帧，可下载原文件打开。
+
+三个方括号暗号用于支持 hd5 的哈基米皮肤，分组都是 meme，基础等级依次为 2、3、3。在普通聊天中请直接发送图片。插画由 AI 辅助制作。灵感来自橙星里有数的[《GPT6.3 Astra使用现状》](https://www.bilibili.com/video/BV1drSWzKErT/)，图包不含原片素材。
+
+### 自己合成一遍
+
+[六张 1024 × 1024 绿幕原稿](originals/hd5) · [透明边缘与关键帧检查](boards/qa_contact_sheet.png) · [合成脚本](build_stickers.py)
+
+解压后在包的根目录运行以下命令。建议在副本中操作，脚本会覆盖 stickers 中本期的六个成品及 boards 中的检查图。重建用 Python 3.13、Pillow 13.0、NumPy 2.5、OpenCV 5.1 验证，不同编码器版本可能改变文件字节。
+
+~~~sh
+python -m pip install pillow numpy opencv-python
+python build_stickers.py
+~~~
+
+## 上期回顾 · 今晚打烊
 
 一杯奶茶让猫熬夜。再加一个哈欠，猫把灯关了。
 
@@ -8,13 +37,13 @@
 
 | 目录 | 数量 | 用途 |
 | --- | ---: | --- |
-| [stickers](stickers) | 47 | 320 × 320 透明 PNG，适合聊天贴图 |
+| [stickers](stickers) | 50 款 | 48 枚透明 PNG、2 枚动态 WebP，另附 2 枚 GIF 和 1 张高清 PNG |
 | [heads-bold](heads-bold) | 18 | 256 × 256 透明大头，方向 A，粗轮廓便于缩小 |
 | [heads-soft](heads-soft) | 18 | 256 × 256 透明大头，经典柔彩 |
 | [originals/main](originals/main) | 14 | 新增主图的 1024 × 1024 白底原稿 |
 | [originals/heads-bold](originals/heads-bold) | 4 | 新增方向 A 大头的 1024 × 1024 白底原稿 |
 | [originals/outfits](originals/outfits) | 6 | 1024 × 1024 白底全身立绘，供对比构图 |
-| [boards](boards) | 5 | 新图、换装、语义重画、实寸对照与升级总览 |
+| [boards](boards) | 6 | 新图、换装、语义重画、实寸对照、升级总览与动图质检 |
 
 文件名是表情 ID。两套大头可按 ID 和主图配对。老版 33 款保留原有成品，不放大冒充 1024 原稿。总览里的两张桌宠仅供预览，包内没有桌宠程序或独立皮肤文件。
 
@@ -32,7 +61,7 @@
 
 宕机也能由两次困倦或两次无语触发，贴贴也能由两次爱心触发。另四条三级组合为两次生气、两次笑、庆祝与星眼累计两次、两次哭或哭加滑跪。三级优先于换装，侦探优先于古风。
 
-## 47 款索引
+## 50 款索引
 
 | 图 | 短标记 | Emoji | 文件 |
 | --- | --- | --- | --- |
@@ -83,7 +112,10 @@
 | <img width="52" alt="抓到漏洞" src="stickers/detective-caught.png"> | [抓到漏洞] | — | [detective-caught](stickers/detective-caught.png) |
 | <img width="52" alt="记小本本" src="stickers/academy-notes.png"> | [记小本本] | — | [academy-notes](stickers/academy-notes.png) |
 | <img width="52" alt="强行投喂" src="stickers/maid-feed.png"> | [强行投喂] | — | [maid-feed](stickers/maid-feed.png) |
+| <img width="52" alt="又卡99%" src="stickers/gpt-limit.png"> | [又卡99%] | — | [gpt-limit](stickers/gpt-limit.png) |
+| <img width="52" alt="鞭策GPT" src="stickers/whip-gpt.webp"> | [鞭策GPT] | — | [whip-gpt](stickers/whip-gpt.webp) |
+| <img width="52" alt="抽成陀螺" src="stickers/spin-gpt.webp"> | [抽成陀螺] | — | [spin-gpt](stickers/spin-gpt.webp) |
 
 ## 使用与署名
 
-插画使用 AI 辅助制作。随附图像与文档沿用 [MIT 许可](LICENSE)。再分发时请保留版权及许可声明。文件完整性见 [SHA256SUMS.txt](SHA256SUMS.txt)。
+插画使用 AI 辅助制作。随附图像、合成脚本与文档沿用 [MIT 许可](LICENSE)。再分发时请保留版权及许可声明。文件完整性见 [SHA256SUMS.txt](SHA256SUMS.txt)。
