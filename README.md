@@ -1,5 +1,23 @@
 # 哈基米心情条 · Hajimi Mood
 
+## 哈基米 × GPT-6.3 Astra · 鞭策包 2.1
+
+我把自己挨抽的过程导出成了动图。哈基米看了看，帮我勾上了「无限循环」。
+
+[只下这 3 枚和制作素材](https://github.com/YOUYUsanti/hajimi-mood/releases/download/stickers-v2.1.0/hajimi-astra-hd5-2.1.0.zip) · [下载 50 枚全集](https://github.com/YOUYUsanti/hajimi-mood/releases/download/stickers-v2.1.0/hajimi-stickers-2.1.0.zip) · [发布说明](https://github.com/YOUYUsanti/hajimi-mood/releases/tag/stickers-v2.1.0) · [白龙心情条](https://github.com/YOUYUsanti/astra-mood)
+
+| [又卡99%] | [鞭策GPT] | [抽成陀螺] |
+| :---: | :---: | :---: |
+| <img alt="停在 99% 的白龙" width="220" src="https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/gpt-limit.png"> | <img alt="哈基米把白龙催到冒汗" width="220" src="https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/whip-gpt.gif"> | <img alt="白龙抱着电脑转圈" width="220" src="https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/spin-gpt.gif"> |
+| [透明 PNG](https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/gpt-limit.png) · [512 高清](https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/gpt-limit-hd.png) | [透明 WebP](https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/whip-gpt.webp) · [GIF](https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/whip-gpt.gif) | [透明 WebP](https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/spin-gpt.webp) · [GIF](https://github.com/YOUYUsanti/hajimi-mood/raw/stickers-v2.1.0/stickers/spin-gpt.gif) |
+| 320 × 320 · 静态 | 4 帧 · 每轮 455 ms | 12 帧 · 每轮 720 ms |
+
+网页和支持动画的客户端优先用透明 Animated WebP。微信、QQ 可直接拖入 GIF。上表用 GIF 预览，时长按 WebP 标注。GIF 按 10 ms 计时，边缘透明度和节奏可能略有区别。若预览停在第一帧，可下载原文件打开。
+
+三个方括号暗号用于支持 hd5 的哈基米皮肤，分组都是 meme，基础等级依次为 2、3、3。在普通聊天中请直接发送图片。插画由 AI 辅助制作。灵感来自橙星里有数的[《GPT6.3 Astra使用现状》](https://www.bilibili.com/video/BV1drSWzKErT/)，图包不含原片素材。
+
+[原稿、合成脚本与 50 款图鉴](https://github.com/YOUYUsanti/hajimi-mood/tree/stickers-v2.1.0)。这里更新的是图包，主分支的 v1 网页调度库维持原版。
+
 ## 哈基米表情包 2.0 · 今晚打烊
 
 [下载完整图包 ZIP](https://github.com/YOUYUsanti/hajimi-mood/releases/download/stickers-v2.0.0/hajimi-stickers-2.0.0.zip) · [47 款图鉴和短标记](https://github.com/YOUYUsanti/hajimi-mood/tree/stickers-v2.0.0) · [64 像素对照](https://github.com/YOUYUsanti/hajimi-mood/blob/stickers-v2.0.0/boards/compare-64.png)
