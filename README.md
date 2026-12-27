@@ -1,5 +1,15 @@
 # 哈基米心情条 · Hajimi Mood
 
+## 哈基米表情包 2.0 · 今晚打烊
+
+[下载完整图包 ZIP](https://github.com/YOUYUsanti/hajimi-mood/releases/download/stickers-v2.0.0/hajimi-stickers-2.0.0.zip) · [47 款图鉴和短标记](https://github.com/YOUYUsanti/hajimi-mood/tree/stickers-v2.0.0) · [64 像素对照](https://github.com/YOUYUsanti/hajimi-mood/blob/stickers-v2.0.0/boards/compare-64.png)
+
+「再干五分钟 🧋😴」——哈基米抱紧枕头，宣布今晚打烊。主图从 33 款加到 47 款，另有粗线与柔彩大头各 18 张、24 张高清原稿和 5 张展板。插画由 AI 辅助制作，按 MIT 许可分享。
+
+本次 2.0 更新为纯素材包，单独放在 [stickers 分支](https://github.com/YOUYUsanti/hajimi-mood/tree/stickers)。下方的 v1.0.0 网页库和试玩页仍保留原来的 29 张和 33 张两套规则。
+
+## 哈基米心情条 v1.0.0
+
 「我就改了一行 👀　这回我认了 🙏😭」
 
 **原味猫**先在屋檐上偷看，接着滑跪，最后嚎哭。**爆表猫**省掉了中间那步，直接哭成一汪小池塘。
